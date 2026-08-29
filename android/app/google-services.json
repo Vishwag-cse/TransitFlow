@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "792292033697",
+    "project_id": "innovative-bustracking",
+    "storage_bucket": "innovative-bustracking.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:792292033697:android:75c88efb093a324337dce0",
+        "android_client_info": {
+          "package_name": "com.example.innovative4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8g0XW56WqOgJ0SX4LMBNUlZg6ajnhUKs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
